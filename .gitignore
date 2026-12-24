@@ -1,0 +1,15 @@
+# downloaded data and the built database (rebuilt by run.py)
+data/
+# generated reports (rebuilt by run.py)
+out/
+# local environment and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.duckdb
+*.duckdb.wal
+*.parquet
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
